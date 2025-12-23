@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" class="scroll-smooth scroll-pt-24">
+<html lang="ar" dir="rtl" class="scroll-smooth scroll-pt-24 overflow-x-hidden">
 
 <head>
     <meta charset="UTF-8" />
@@ -114,10 +114,10 @@
 </head>
 
 <body
-    class="font-cairo text-gray-800 bg-gray-50 dark:bg-dark-bg dark:text-gray-100 transition-colors duration-300 overflow-x-hidden">
+    class="font-cairo text-gray-800 bg-gray-50 dark:bg-dark-bg dark:text-gray-100 transition-colors duration-300 overflow-x-hidden w-full relative">
 
     <!-- Preloader -->
-    <div id="loader">
+    <div id="loader" class="fixed inset-0 z-[9999] w-full h-[100dvh] bg-white dark:bg-dark-bg flex flex-col justify-center items-center transition-opacity duration-500">
         <div class="text-center">
             <div
                 class="w-16 h-16 border-4 border-blue-600 border-t-transparent border-b-gold rounded-full animate-spin mx-auto mb-4">
@@ -138,7 +138,7 @@
     </a>
 
     <!-- Header -->
-    <header id="header" class="glass fixed w-full top-0 z-50 transition-all duration-300 animate-slide-down">
+    <header id="header" class="glass fixed inset-x-0 top-0 z-50 transition-all duration-300 animate-slide-down">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20 relative">
                 <!-- Logo -->
@@ -150,29 +150,33 @@
                 </div>
 
                 <!-- Desktop Menu (Centered) -->
-                <nav
+                <nav id="desktop-nav"
                     class="hidden md:flex items-center gap-8 absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
                     <div class="flex items-center gap-8">
                         <a href="#home"
                             class="nav-link-glow text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-gold font-bold transition duration-300 relative group py-2">
+                            <i class="fas fa-home w-6 text-center md:hidden"></i>
                             <span data-i18n="NAV.HOME">الرئيسية</span>
                             <span
                                 class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary dark:bg-gold transition-all duration-300 group-hover:w-full"></span>
                         </a>
                         <a href="#about"
                             class="nav-link-glow text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-gold font-bold transition duration-300 relative group py-2">
+                            <i class="fas fa-info-circle w-6 text-center md:hidden"></i>
                             <span data-i18n="NAV.ABOUT">من نحن</span>
                             <span
                                 class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary dark:bg-gold transition-all duration-300 group-hover:w-full"></span>
                         </a>
                         <a href="#services"
                             class="nav-link-glow text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-gold font-bold transition duration-300 relative group py-2">
+                            <i class="fas fa-tools w-6 text-center md:hidden"></i>
                             <span data-i18n="NAV.SERVICES">خدماتنا</span>
                             <span
                                 class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary dark:bg-gold transition-all duration-300 group-hover:w-full"></span>
                         </a>
                         <a href="#portfolio"
                             class="nav-link-glow text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-gold font-bold transition duration-300 relative group py-2">
+                            <i class="fas fa-images w-6 text-center md:hidden"></i>
                             <span data-i18n="NAV.PORTFOLIO">أعمالنا</span>
                             <span
                                 class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary dark:bg-gold transition-all duration-300 group-hover:w-full"></span>
@@ -219,38 +223,23 @@
     </header>
 
     <!-- Mobile Menu Overlay & Sidebar -->
-    <div id="mobile-menu-overlay" class="fixed inset-0 bg-black/50 z-[60] hidden opacity-0 backdrop-blur-sm"
-        onclick="toggleMobileMenu()"></div>
+    <div id="mobile-menu-overlay" class="fixed inset-0 bg-black/50 z-[60] hidden opacity-0 backdrop-blur-sm"></div>
     <div id="mobile-menu-sidebar"
-        class="fixed top-0 right-0 w-[85%] max-w-[300px] h-full bg-white dark:bg-dark-card z-[70] shadow-2xl transform translate-x-full flex flex-col transition-transform duration-300">
+        class="fixed top-0 end-0 w-[85%] max-w-[300px] h-full bg-white dark:bg-dark-card z-[70] shadow-2xl transform mobile-sidebar-closed flex flex-col transition-transform duration-300 hidden"
+        style="will-change: transform;">
         <div
             class="p-6 flex justify-between items-center border-b border-gray-100 dark:border-gray-700 bg-gray-50 dark:bg-gray-800/50">
             <span class="text-2xl font-black text-primary dark:text-white">IFG<span class="text-gold">.</span></span>
-            <button onclick="toggleMobileMenu()"
+            <button id="mobile-menu-close-btn"
                 class="w-8 h-8 flex items-center justify-center rounded-full bg-red-100 text-red-500 hover:bg-red-500 hover:text-white transition">
                 <i class="fas fa-times text-lg"></i>
             </button>
         </div>
-        <div class="flex-1 overflow-y-auto py-6 px-4 space-y-2">
-            <a href="#home" onclick="toggleMobileMenu()"
-                class="block px-4 py-3 rounded-xl text-lg font-bold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 hover:text-primary dark:hover:text-gold transition flex items-center gap-3">
-                <i class="fas fa-home w-6 text-center text-gray-400 group-hover:text-primary"></i> <span data-i18n="NAV.HOME">الرئيسية</span>
-            </a>
-            <a href="#about" onclick="toggleMobileMenu()"
-                class="block px-4 py-3 rounded-xl text-lg font-bold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 hover:text-primary dark:hover:text-gold transition flex items-center gap-3">
-                <i class="fas fa-info-circle w-6 text-center text-gray-400 group-hover:text-primary"></i> <span data-i18n="NAV.ABOUT">من نحن</span>
-            </a>
-            <a href="#services" onclick="toggleMobileMenu()"
-                class="block px-4 py-3 rounded-xl text-lg font-bold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 hover:text-primary dark:hover:text-gold transition flex items-center gap-3">
-                <i class="fas fa-layer-group w-6 text-center text-gray-400 group-hover:text-primary"></i> <span data-i18n="NAV.SERVICES">خدماتنا</span>
-            </a>
-            <a href="#portfolio" onclick="toggleMobileMenu()"
-                class="block px-4 py-3 rounded-xl text-lg font-bold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 hover:text-primary dark:hover:text-gold transition flex items-center gap-3">
-                <i class="fas fa-images w-6 text-center text-gray-400 group-hover:text-primary"></i> <span data-i18n="NAV.PORTFOLIO">أعمالنا</span>
-            </a>
+        <div id="mobile-nav-links" class="flex-1 overflow-y-auto py-6 px-4 space-y-2">
+            <!-- Links will be injected here by JS -->
         </div>
         <div class="p-6 bg-gray-50 dark:bg-gray-800 border-t border-gray-100 dark:border-gray-700">
-            <a href="#contact" onclick="toggleMobileMenu()"
+            <a href="#contact" id="mobile-menu-contact-btn"
                 class="btn-premium block w-full py-3.5 bg-primary text-white text-center rounded-xl font-bold shadow-lg mb-4">
                 <span data-i18n="NAV.CONTACT">تواصل معنا</span>
             </a>
@@ -272,8 +261,8 @@
     <!-- Hero Section -->
     <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
         <!-- Background Elements -->
-        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-blue-500/10 blur-3xl"></div>
-        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-gold/10 blur-3xl"></div>
+        <div class="absolute top-0 end-0 -me-20 -mt-20 w-96 h-96 rounded-full bg-blue-500/10 blur-3xl"></div>
+        <div class="absolute bottom-0 start-0 -ms-20 -mb-20 w-96 h-96 rounded-full bg-gold/10 blur-3xl"></div>
 
         <div class="container mx-auto px-4 relative z-10">
             <div class="flex flex-col lg:flex-row items-center gap-12">
@@ -628,8 +617,8 @@
     <!-- Portfolio Section -->
     <section id="portfolio" class="py-20 bg-white dark:bg-dark-bg">
         <div class="container mx-auto px-4">
-            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
-                <div data-aos="fade-left">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-end mb-12">
+                <div data-aos="fade-left" class="text-center md:text-start">
                     <h4 class="text-primary dark:text-blue-400 font-bold uppercase tracking-wider mb-2" data-i18n="PORTFOLIO.LABEL">معرض الأعمال
                     </h4>
                     <h2 class="text-3xl md:text-4xl font-black dark:text-white" data-i18n="PORTFOLIO.TITLE">أحدث مشاريعنا</h2>

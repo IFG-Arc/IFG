@@ -71,10 +71,20 @@ const showNotification = (title, message, type = 'success') => {
 // Preloader
 window.addEventListener('load', () => {
     const loader = document.getElementById('loader');
+    if (!loader) return;
+    
+    // Ensure header is invisible initially if covered by loader
+    const header = document.getElementById('header');
+    
     setTimeout(() => {
         loader.style.opacity = '0';
         setTimeout(() => {
             loader.style.display = 'none';
+            // Trigger AOS or other entry animations here if needed
+            if (header) {
+                // Ensure header animation plays correctly
+                header.style.animationPlayState = 'running';
+            }
         }, 500);
     }, 1000);
 });
@@ -108,40 +118,112 @@ if (themeToggleMobileBtn) {
     themeToggleMobileBtn.addEventListener('click', toggleTheme);
 }
 
-// Mobile Menu
-const toggleMobileMenu = () => {
-    const overlay = document.getElementById('mobile-menu-overlay');
-    const sidebar = document.getElementById('mobile-menu-sidebar');
-    const body = document.body;
+// Mobile Menu Manager
+const MobileMenuManager = {
+    init() {
+        this.overlay = document.getElementById('mobile-menu-overlay');
+        this.sidebar = document.getElementById('mobile-menu-sidebar');
+        this.desktopNav = document.getElementById('desktop-nav');
+        this.mobileNavContainer = document.getElementById('mobile-nav-links');
+        this.toggleBtn = document.getElementById('mobile-menu-btn');
+        this.closeBtn = document.getElementById('mobile-menu-close-btn');
+        this.contactBtn = document.getElementById('mobile-menu-contact-btn');
 
-    if (overlay.classList.contains('hidden')) {
-        // Open
-        overlay.classList.remove('hidden');
-        setTimeout(() => overlay.classList.remove('opacity-0'), 10);
-        sidebar.classList.remove('translate-x-full');
-        body.classList.add('overflow-hidden');
-    } else {
-        // Close
-        overlay.classList.add('opacity-0');
-        sidebar.classList.add('translate-x-full');
-        body.classList.remove('overflow-hidden');
+        if (!this.overlay || !this.sidebar || !this.desktopNav || !this.mobileNavContainer) return;
+
+        this.injectLinks();
+        this.bindEvents();
+    },
+
+    injectLinks() {
+        // Clear existing
+        this.mobileNavContainer.innerHTML = '';
         
+        // Clone desktop links
+        const desktopLinks = this.desktopNav.querySelectorAll('a');
+        desktopLinks.forEach(link => {
+            const clone = link.cloneNode(true);
+            
+            // Clean up clone classes
+            clone.className = 'block px-4 py-3 rounded-xl text-lg font-bold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 hover:text-primary dark:hover:text-gold transition flex items-center gap-3';
+            
+            // Ensure icon visibility
+            const icon = clone.querySelector('i');
+            if (icon) {
+                icon.className = icon.className.replace('md:hidden', '').trim(); // Remove md:hidden if present
+                if (!icon.className.includes('w-6')) icon.classList.add('w-6', 'text-center', 'text-gray-400', 'group-hover:text-primary');
+            }
+
+            // Remove desktop specific elements like the underline span
+            const spanUnderline = clone.querySelector('span.absolute');
+            if (spanUnderline) spanUnderline.remove();
+
+            // Add click handler to close menu
+            clone.addEventListener('click', () => this.close());
+
+            this.mobileNavContainer.appendChild(clone);
+        });
+    },
+
+    bindEvents() {
+        if (this.toggleBtn) {
+            this.toggleBtn.onclick = (e) => {
+                e.preventDefault();
+                this.toggle();
+            };
+        }
+        if (this.closeBtn) {
+            this.closeBtn.onclick = () => this.close();
+        }
+        if (this.overlay) {
+            this.overlay.onclick = () => this.close();
+        }
+        if (this.contactBtn) {
+            this.contactBtn.onclick = () => this.close();
+        }
+    },
+
+    open() {
+        this.overlay.classList.remove('hidden');
+        this.sidebar.classList.remove('hidden');
+        
+        // Force reflow
+        void this.sidebar.offsetWidth;
+
+        this.overlay.classList.remove('opacity-0');
+        requestAnimationFrame(() => {
+            this.sidebar.classList.remove('mobile-sidebar-closed');
+        });
+        document.body.classList.add('overflow-hidden');
+    },
+
+    close() {
+        this.overlay.classList.add('opacity-0');
+        this.sidebar.classList.add('mobile-sidebar-closed');
+        document.body.classList.remove('overflow-hidden');
+
         setTimeout(() => {
-            overlay.classList.add('hidden');
+            this.overlay.classList.add('hidden');
+            this.sidebar.classList.add('hidden');
         }, 300);
+    },
+
+    toggle() {
+        if (this.overlay.classList.contains('hidden')) {
+            this.open();
+        } else {
+            this.close();
+        }
     }
 };
 
-// Make it global for HTML onclick attributes
-window.toggleMobileMenu = toggleMobileMenu;
+// Initialize Mobile Menu
+document.addEventListener('DOMContentLoaded', () => {
+    MobileMenuManager.init();
+});
 
-const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-if (mobileMenuBtn) {
-    mobileMenuBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        toggleMobileMenu();
-    });
-}
+// Legacy support for inline onclicks (if any remain)
+window.toggleMobileMenu = () => MobileMenuManager.toggle();
 
 // Sticky Navbar with Glass Effect on Scroll
 const header = document.getElementById('header');

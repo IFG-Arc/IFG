@@ -18,7 +18,7 @@
     --animate-float: float 6s ease-in-out infinite;
     --animate-spin-slow: spin 12s linear infinite;
     --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-    --animate-slide-down: slideDown 0.8s ease-out;
+    --animate-slide-down: slideDown 0.8s ease-out forwards;
 
     @keyframes float {
 
@@ -115,37 +115,25 @@
     }
 }
 
-/* Loader */
-#loader {
-    position: fixed;
-    inset: 0;
-    z-index: 9999;
-    background: #ffffff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    transition: opacity 0.5s ease;
+/* Mobile Menu State */
+.mobile-sidebar-closed {
+    transform: translateX(100%);
 }
-
-.dark #loader {
-    background: #0f172a;
+[dir="rtl"] .mobile-sidebar-closed {
+    transform: translateX(-100%);
 }
 
 /* Custom Components */
 .whatsapp-float {
     position: fixed;
     bottom: 30px;
-    right: 30px;
+    inset-inline-end: 30px;
     z-index: 50;
     transition: transform 0.3s ease;
 }
 
 .whatsapp-float:hover {
     transform: translateY(-5px);
-}
-
-.btn-premium {
-    transition: all 0.3s ease;
 }
 
 .btn-premium:hover {
@@ -157,17 +145,9 @@
     transform: scale(0.98);
 }
 
-.btn-whatsapp-premium {
-    transition: all 0.3s ease;
-}
-
 .btn-whatsapp-premium:hover {
     transform: translateY(-2px);
     box-shadow: 0 10px 20px -10px rgba(37, 211, 102, 0.5);
-}
-
-.btn-outline-premium {
-    transition: all 0.3s ease;
 }
 
 .btn-outline-premium:hover {

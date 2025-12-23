@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth scroll-pt-24">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="الشركة الدولية للتشطيبات والمقاولات العامة (IFG) - رواد في عالم الديكور، التشطيبات المتكاملة، والمقاولات بأعلى معايير الجودة والفخامة." />
+    <meta name="keywords" content="تشطيبات, مقاولات, ديكور داخلي, IFG, هندسة, تصميم, دهانات, سمارت هوم, مدينة الشروق" />
+    <title>IFG | الدولية للتشطيبات والمقاولات العامة</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Modern Enhancements */
+        
+        /* Glass Navbar */
+        .glass {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.8) !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+        
+        .dark .glass {
+            background: rgba(15, 23, 42, 0.8) !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        /* Shine Effect for Buttons */
+        @keyframes shine {
+            0% { left: -100%; opacity: 0; }
+            50% { opacity: 0.5; }
+            100% { left: 100%; opacity: 0; }
+        }
+        
+        .btn-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-shine::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(to right, transparent, rgba(255,255,255,0.4), transparent);
+            transform: skewX(-25deg);
+            animation: shine 3s infinite;
+        }
+        
+        /* Nav Link Hover Glow */
+        .nav-link-glow {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link-glow:hover {
+            text-shadow: 0 0 12px rgba(30, 58, 138, 0.4);
+            transform: translateY(-1px);
+        }
+        
+        .dark .nav-link-glow:hover {
+            text-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+        }
+        
+        /* Footer Gradient Border */
+        .footer-gradient-border {
+            position: relative;
+        }
+        
+        .footer-gradient-border::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #1e3a8a, #d4af37, #1e3a8a);
+            background-size: 200% 100%;
+            animation: gradientMove 3s linear infinite;
+        }
+        
+        @keyframes gradientMove {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 100% 0%; }
+        }
+        
+        /* Footer Link Slide */
+        .footer-link-slide {
+            transition: padding-inline-start 0.3s ease, color 0.3s ease;
+        }
+        
+        .footer-link-slide:hover {
+            padding-inline-start: 8px;
+        }
+    </style>
+</head>
+
+<body
+    class="font-cairo text-gray-800 bg-gray-50 dark:bg-dark-bg dark:text-gray-100 transition-colors duration-300 overflow-x-hidden">
+
+    <!-- Preloader -->
+    <div id="loader">
+        <div class="text-center">
+            <div
+                class="w-16 h-16 border-4 border-blue-600 border-t-transparent border-b-gold rounded-full animate-spin mx-auto mb-4">
+            </div>
+            <h2 class="text-2xl font-bold text-primary dark:text-white tracking-widest">IFG</h2>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/201150333001" target="_blank" class="whatsapp-float group">
+        <div
+            class="absolute -top-12 right-0 bg-white dark:bg-gray-800 text-gray-800 dark:text-white text-xs font-bold py-1 px-3 rounded shadow-lg opacity-0 group-hover:opacity-100 transition duration-300 whitespace-nowrap" data-i18n="FLOATING.WHATSAPP">
+            تواصل معنا عبر واتساب
+        </div>
+        <div class="w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center shadow-2xl animate-pulse-slow">
+            <i class="fab fa-whatsapp text-white text-3xl"></i>
+        </div>
+    </a>
+
+    <!-- Header -->
+    <header id="header" class="glass fixed w-full top-0 z-50 transition-all duration-300 animate-slide-down">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 relative">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="./Photos/Logo.png" alt="IFG Logo" class="w-12 h-12 object-cover rounded-full">
+                    <a href="#" class="text-3xl font-black tracking-tighter text-primary dark:text-white">
+                        IFG<span class="text-gold text-4xl">.</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu (Centered) -->
+                <nav
+                    class="hidden md:flex items-center gap-8 absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                    <div class="flex items-center gap-8">
+                        <a href="#home"
+                            class="nav-link-glow text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-gold font-bold transition duration-300 relative group py-2">
+                            <span data-i18n="NAV.HOME">الرئيسية</span>
+                            <span
+                                class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary dark:bg-gold transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                        <a href="#about"
+                            class="nav-link-glow text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-gold font-bold transition duration-300 relative group py-2">
+                            <span data-i18n="NAV.ABOUT">من نحن</span>
+                            <span
+                                class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary dark:bg-gold transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                        <a href="#services"
+                            class="nav-link-glow text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-gold font-bold transition duration-300 relative group py-2">
+                            <span data-i18n="NAV.SERVICES">خدماتنا</span>
+                            <span
+                                class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary dark:bg-gold transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                        <a href="#portfolio"
+                            class="nav-link-glow text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-gold font-bold transition duration-300 relative group py-2">
+                            <span data-i18n="NAV.PORTFOLIO">أعمالنا</span>
+                            <span
+                                class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary dark:bg-gold transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                    </div>
+                </nav>
+
+                <!-- Right Side Controls (Desktop) -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="#contact"
+                        class="btn-premium btn-shine px-6 py-2.5 bg-primary text-white rounded-full font-bold flex items-center gap-2 hover:shadow-lg hover:shadow-primary/30 transform hover:-translate-y-0.5 transition-all duration-300">
+                        <i class="fas fa-phone-alt text-sm"></i> <span data-i18n="NAV.CONTACT">تواصل معنا</span>
+                    </a>
+
+                    <!-- Theme Toggle -->
+                    <button id="theme-toggle"
+                        class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-yellow-400 hover:bg-white dark:hover:bg-gray-700 shadow-sm hover:shadow-md transition-all duration-300 border border-gray-200 dark:border-gray-700">
+                        <i class="fas fa-moon dark:!hidden text-lg"></i>
+                        <i class="fas fa-sun !hidden dark:!inline text-lg"></i>
+                    </button>
+                    <!-- Language Toggle -->
+                    <button id="lang-toggle" class="lang-toggle w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-yellow-400 hover:bg-white dark:hover:bg-gray-700 shadow-sm hover:shadow-md transition-all duration-300 border border-gray-200 dark:border-gray-700">
+                        <span class="font-bold text-sm">AR</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center gap-4">
+                    <button id="theme-toggle-mobile"
+                        class="p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-yellow-400 focus:outline-none">
+                        <i class="fas fa-moon dark:!hidden"></i>
+                        <i class="fas fa-sun !hidden dark:!inline"></i>
+                    </button>
+                    <!-- Language Toggle (Mobile) -->
+                    <button id="lang-toggle-mobile" class="lang-toggle p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-yellow-400 focus:outline-none">
+                        <span class="font-bold text-sm">AR</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="text-gray-700 dark:text-white focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay & Sidebar -->
+    <div id="mobile-menu-overlay" class="fixed inset-0 bg-black/50 z-[60] hidden opacity-0 backdrop-blur-sm"
+        onclick="toggleMobileMenu()"></div>
+    <div id="mobile-menu-sidebar"
+        class="fixed top-0 right-0 w-[85%] max-w-[300px] h-full bg-white dark:bg-dark-card z-[70] shadow-2xl transform translate-x-full flex flex-col transition-transform duration-300">
+        <div
+            class="p-6 flex justify-between items-center border-b border-gray-100 dark:border-gray-700 bg-gray-50 dark:bg-gray-800/50">
+            <span class="text-2xl font-black text-primary dark:text-white">IFG<span class="text-gold">.</span></span>
+            <button onclick="toggleMobileMenu()"
+                class="w-8 h-8 flex items-center justify-center rounded-full bg-red-100 text-red-500 hover:bg-red-500 hover:text-white transition">
+                <i class="fas fa-times text-lg"></i>
+            </button>
+        </div>
+        <div class="flex-1 overflow-y-auto py-6 px-4 space-y-2">
+            <a href="#home" onclick="toggleMobileMenu()"
+                class="block px-4 py-3 rounded-xl text-lg font-bold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 hover:text-primary dark:hover:text-gold transition flex items-center gap-3">
+                <i class="fas fa-home w-6 text-center text-gray-400 group-hover:text-primary"></i> <span data-i18n="NAV.HOME">الرئيسية</span>
+            </a>
+            <a href="#about" onclick="toggleMobileMenu()"
+                class="block px-4 py-3 rounded-xl text-lg font-bold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 hover:text-primary dark:hover:text-gold transition flex items-center gap-3">
+                <i class="fas fa-info-circle w-6 text-center text-gray-400 group-hover:text-primary"></i> <span data-i18n="NAV.ABOUT">من نحن</span>
+            </a>
+            <a href="#services" onclick="toggleMobileMenu()"
+                class="block px-4 py-3 rounded-xl text-lg font-bold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 hover:text-primary dark:hover:text-gold transition flex items-center gap-3">
+                <i class="fas fa-layer-group w-6 text-center text-gray-400 group-hover:text-primary"></i> <span data-i18n="NAV.SERVICES">خدماتنا</span>
+            </a>
+            <a href="#portfolio" onclick="toggleMobileMenu()"
+                class="block px-4 py-3 rounded-xl text-lg font-bold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 hover:text-primary dark:hover:text-gold transition flex items-center gap-3">
+                <i class="fas fa-images w-6 text-center text-gray-400 group-hover:text-primary"></i> <span data-i18n="NAV.PORTFOLIO">أعمالنا</span>
+            </a>
+        </div>
+        <div class="p-6 bg-gray-50 dark:bg-gray-800 border-t border-gray-100 dark:border-gray-700">
+            <a href="#contact" onclick="toggleMobileMenu()"
+                class="btn-premium block w-full py-3.5 bg-primary text-white text-center rounded-xl font-bold shadow-lg mb-4">
+                <span data-i18n="NAV.CONTACT">تواصل معنا</span>
+            </a>
+            <div class="flex justify-center gap-4">
+                <a href="https://www.facebook.com/InternationalForFinishesAndGeneralContracting" target="_blank"
+                    class="w-10 h-10 rounded-full bg-blue-600/10 text-blue-600 flex items-center justify-center hover:bg-blue-600 hover:text-white transition transform hover:scale-110 border border-blue-600/20"><i
+                        class="fab fa-facebook-f text-lg"></i></a>
+                <a href="https://www.instagram.com/ldwlylltshtybt/?fbclid=IwY2xjawO2PdxleHRuA2FlbQIxMABicmlkETFLUkNka0ZNZFlzQnBmUTNyc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHhf0qgjUdxw3GUHoA6qxiyDZsHXfs63oqgQs2FH0pcnRq-4C_JTWdyXk2xoS_aem_tO-mzcf53aXo7KwnfF3d1g#"
+                    target="_blank"
+                    class="w-10 h-10 rounded-full bg-pink-600/10 text-pink-600 flex items-center justify-center hover:bg-pink-600 hover:text-white transition transform hover:scale-110 border border-pink-600/20"><i
+                        class="fab fa-instagram text-lg"></i></a>
+                <a href="https://wa.me/201150333001" target="_blank"
+                    class="w-10 h-10 rounded-full bg-green-500/10 text-green-600 flex items-center justify-center hover:bg-green-500 hover:text-white transition transform hover:scale-110 border border-green-500/20"><i
+                        class="fab fa-whatsapp text-lg"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-blue-500/10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-gold/10 blur-3xl"></div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <!-- Text Content -->
+                <div class="lg:w-1/2 text-center lg:text-right" data-aos="fade-left" data-aos-duration="1000">
+                    <span
+                        class="inline-block py-1 px-3 rounded-full bg-blue-100 dark:bg-blue-900/30 text-primary dark:text-blue-300 text-sm font-bold mb-4 border border-blue-200 dark:border-blue-800">
+                        <i class="fas fa-star text-gold mr-1"></i> <span data-i18n="HERO.BADGE">الريادة في عالم المقاولات</span>
+                    </span>
+                    <h1 class="text-4xl lg:text-6xl font-black mb-6 leading-tight">
+                        <span data-i18n="HERO.TITLE_PREFIX">نحول خيالك إلى</span> <br>
+                        <span class="text-gradient" data-i18n="HERO.TITLE_HIGHLIGHT">واقع ملموس</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 dark:text-gray-300 mb-8 leading-relaxed" data-i18n="HERO.DESCRIPTION">
+                        الدولية للتشطيبات والمقاولات العامة تقدم لك حلولاً متكاملة تجمع بين الرقي، الدقة في التنفيذ،
+                        والالتزام بالمواعيد. منزلك، مكتبك، أو مشروعك بأيدي أمينة.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="https://wa.me/201150333001" target="_blank"
+                            class="btn-whatsapp-premium btn-shine px-8 py-4 bg-[#25D366] text-white rounded-xl font-bold shadow-xl shadow-green-500/20 flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp text-xl"></i> <span data-i18n="HERO.BTN_WHATSAPP">تواصل عبر واتساب</span>
+                        </a>
+                        <a href="#portfolio"
+                            class="btn-outline-premium btn-shine px-8 py-4 bg-white dark:bg-gray-800 text-gray-800 dark:text-white border border-gray-200 dark:border-gray-700 rounded-xl font-bold flex items-center justify-center gap-2">
+                            <i class="fas fa-play-circle text-gold"></i> <span data-i18n="HERO.BTN_PORTFOLIO">شاهد أعمالنا</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div
+                        class="mt-10 flex items-center justify-center lg:justify-start gap-6 text-gray-500 dark:text-gray-400 text-sm font-semibold">
+                        <div class="flex items-center gap-2">
+                            <i class="fas fa-check-circle text-green-500"></i> <span data-i18n="HERO.TRUST.QUALITY">ضمان الجودة</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fas fa-check-circle text-green-500"></i> <span data-i18n="HERO.TRUST.SUPERVISION">إشراف هندسي</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fas fa-check-circle text-green-500"></i> <span data-i18n="HERO.TRUST.DELIVERY">تسليم فوري</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image/Visual -->
+                <div class="lg:w-1/2 relative" data-aos="fade-right" data-aos-duration="1200">
+                    <div
+                        class="relative z-10 rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/20 border-4 border-white dark:border-gray-700 transform rotate-2 hover:rotate-0 transition duration-500">
+                        <img src="./Photos/services/10.avif" alt="Interior Design" class="w-full h-auto object-cover">
+
+                        <!-- Floating Card -->
+                        <div
+                            class="absolute bottom-6 right-6 glass p-4 rounded-xl shadow-lg animate-float hidden sm:block">
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-green-500 flex items-center justify-center text-white">
+                                    <i class="fas fa-home"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 dark:text-gray-300" data-i18n="HERO.FLOAT_CARD.LABEL">مشاريع منجزة</p>
+                                    <p class="font-bold text-gray-800 dark:text-white" data-i18n="HERO.FLOAT_CARD.VALUE">+350 مشروع</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Decorative Elements -->
+                    <div class="absolute -top-10 -right-10 w-20 h-20 bg-gold rounded-full opacity-20 animate-bounce">
+                    </div>
+                    <div
+                        class="absolute -bottom-10 -left-10 w-32 h-32 border-4 border-primary rounded-full opacity-10 animate-spin-slow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-10 bg-primary dark:bg-blue-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('./Photos/services/11.png')] opacity-10">
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-x-reverse divide-blue-400/30">
+                <div data-aos="zoom-in" data-aos-delay="0">
+                    <div class="text-4xl md:text-5xl font-black text-gold mb-2 counter" data-target="15">0</div>
+                    <p class="text-sm md:text-base font-medium opacity-80" data-i18n="STATS.YEARS">سنة خبرة</p>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-4xl md:text-5xl font-black text-gold mb-2 counter" data-target="350">0</div>
+                    <p class="text-sm md:text-base font-medium opacity-80" data-i18n="STATS.PROJECTS">مشروع مكتمل</p>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-4xl md:text-5xl font-black text-gold mb-2 counter" data-target="40">0</div>
+                    <p class="text-sm md:text-base font-medium opacity-80" data-i18n="STATS.TEAM">فريق متخصص</p>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="300">
+                    <div class="text-4xl md:text-5xl font-black text-gold mb-2 counter" data-target="100">0</div>
+                    <p class="text-sm md:text-base font-medium opacity-80" data-i18n="STATS.SATISFACTION">% نسبة رضا العملاء</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 lg:py-28 bg-white dark:bg-dark-bg">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <div class="relative">
+                        <img src="./Photos/services/12.avif" alt="About Us"
+                            class="rounded-tr-[4rem] rounded-bl-[4rem] shadow-2xl z-10 relative">
+                        <div
+                            class="absolute -bottom-6 -right-6 w-full h-full border-4 border-gold rounded-tr-[4rem] rounded-bl-[4rem] z-0">
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <h4 class="text-primary dark:text-blue-400 font-bold uppercase tracking-wider mb-2" data-i18n="ABOUT.LABEL">من نحن</h4>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 dark:text-white"><span data-i18n="ABOUT.TITLE">خبراء في تحويل المساحات إلى</span> <span
+                            class="text-gold" data-i18n="ABOUT.TITLE_HIGHLIGHT">تحف فنية</span></h2>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed" data-i18n="ABOUT.DESCRIPTION">
+                        نحن في "IFG" نؤمن بأن المكان الذي تعيش أو تعمل فيه يؤثر بشكل مباشر على جودة حياتك وإنتاجيتك.
+                        لذلك، نسخر خبرتنا الممتدة لسنوات في مجالات التشطيبات والديكور والمقاولات لنقدم لك نتائج تفوق
+                        توقعاتك.
+                    </p>
+
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary mt-1 ml-3"></i>
+                            <span class="text-gray-700 dark:text-gray-200" data-i18n="ABOUT.POINTS.1">استخدام أجود الخامات المعتمدة عالمياً.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary mt-1 ml-3"></i>
+                            <span class="text-gray-700 dark:text-gray-200" data-i18n="ABOUT.POINTS.2">فريق عمل هندسي وفني على أعلى مستوى من
+                                الكفاءة.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary mt-1 ml-3"></i>
+                            <span class="text-gray-700 dark:text-gray-200" data-i18n="ABOUT.POINTS.3">التزام صارم بالميزانية والجدول الزمني.</span>
+                        </li>
+                    </ul>
+
+                    <a href="#services"
+                        class="btn-premium inline-block px-8 py-3 bg-primary text-white rounded-xl font-bold shadow-lg flex items-center justify-center gap-2 w-fit" data-i18n-text="ABOUT.BTN_SERVICES">
+                        اكتشف خدماتنا <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50 dark:bg-gray-900/50">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h4 class="text-primary dark:text-blue-400 font-bold uppercase tracking-wider mb-2" data-i18n="SERVICES.LABEL">خدماتنا</h4>
+                <h2 class="text-3xl md:text-4xl font-black mb-4 dark:text-white" data-i18n="SERVICES.TITLE">ماذا نقدم لك؟</h2>
+                <p class="text-gray-600 dark:text-gray-400" data-i18n="SERVICES.DESCRIPTION">نقدم مجموعة شاملة من الخدمات لتغطية كافة احتياجاتك من
+                    التأسيس وحتى التسليم "على المفتاح".</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="card-glow bg-white dark:bg-dark-card rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group border border-gray-100 dark:border-gray-700 overflow-hidden h-full flex flex-col"
+                    data-aos="fade-up" data-aos-delay="0">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./Photos/services/01.avif" alt="دهانات وديكورات"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 pt-0 relative flex-1">
+                        <div
+                            class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center -mt-7 mb-4 relative z-10 group-hover:bg-primary transition duration-300 shadow-lg">
+                            <i
+                                class="fas fa-paint-roller text-2xl text-primary dark:text-blue-300 group-hover:text-white transition"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 dark:text-white" data-i18n="SERVICES.ITEMS.DECOR.TITLE">دهانات وديكورات</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed" data-i18n="SERVICES.ITEMS.DECOR.DESC">تنفيذ أحدث تقنيات الدهانات،
+                            ورق
+                            الحائط، واللمسات الديكورية التي تضفي روحاً للمكان.</p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="card-glow bg-white dark:bg-dark-card rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group border border-gray-100 dark:border-gray-700 overflow-hidden h-full flex flex-col"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./Photos/services/02.avif" alt="أعمال البناء والترميم"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 pt-0 relative flex-1">
+                        <div
+                            class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center -mt-7 mb-4 relative z-10 group-hover:bg-primary transition duration-300 shadow-lg">
+                            <i
+                                class="fas fa-hammer text-2xl text-primary dark:text-blue-300 group-hover:text-white transition"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 dark:text-white" data-i18n="SERVICES.ITEMS.CONSTRUCTION.TITLE">أعمال البناء والترميم</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed" data-i18n="SERVICES.ITEMS.CONSTRUCTION.DESC">خدمات البناء، الهدم،
+                            التوسعة،
+                            والترميم الشامل للمباني القديمة والحديثة.</p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="card-glow bg-white dark:bg-dark-card rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group border border-gray-100 dark:border-gray-700 overflow-hidden h-full flex flex-col"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./Photos/services/03.jpg" alt="كهرباء وأنظمة ذكية"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 pt-0 relative flex-1">
+                        <div
+                            class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center -mt-7 mb-4 relative z-10 group-hover:bg-primary transition duration-300 shadow-lg">
+                            <i
+                                class="fas fa-plug text-2xl text-primary dark:text-blue-300 group-hover:text-white transition"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 dark:text-white" data-i18n="SERVICES.ITEMS.ELECTRIC.TITLE">كهرباء وأنظمة ذكية</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed" data-i18n="SERVICES.ITEMS.ELECTRIC.DESC">تأسيس وتشطيب الكهرباء،
+                            الإضاءة
+                            الحديثة، وأنظمة المنازل الذكية (Smart Home).</p>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="card-glow bg-white dark:bg-dark-card rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group border border-gray-100 dark:border-gray-700 overflow-hidden h-full flex flex-col"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./Photos/services/04.jpg" alt="سباكة وصحي"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 pt-0 relative flex-1">
+                        <div
+                            class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center -mt-7 mb-4 relative z-10 group-hover:bg-primary transition duration-300 shadow-lg">
+                            <i
+                                class="fas fa-faucet text-2xl text-primary dark:text-blue-300 group-hover:text-white transition"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 dark:text-white" data-i18n="SERVICES.ITEMS.PLUMBING.TITLE">سباكة وصحي</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed" data-i18n="SERVICES.ITEMS.PLUMBING.DESC">تأسيس شبكات المياه والصرف
+                            الصحي،
+                            وتركيب أطقم الحمامات والمطابخ بدقة عالية.</p>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="card-glow bg-white dark:bg-dark-card rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group border border-gray-100 dark:border-gray-700 overflow-hidden h-full flex flex-col"
+                    data-aos="fade-up" data-aos-delay="400">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./Photos/services/05.jpg" alt="أرضيات وتكسيات"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 pt-0 relative flex-1">
+                        <div
+                            class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center -mt-7 mb-4 relative z-10 group-hover:bg-primary transition duration-300 shadow-lg">
+                            <i
+                                class="fas fa-layer-group text-2xl text-primary dark:text-blue-300 group-hover:text-white transition"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 dark:text-white" data-i18n="SERVICES.ITEMS.FLOORING.TITLE">أرضيات وتكسيات</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed" data-i18n="SERVICES.ITEMS.FLOORING.DESC">تركيب السيراميك، البورسلين،
+                            الرخام، والباركية بأحدث التصاميم.</p>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="card-glow bg-white dark:bg-dark-card rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group border border-gray-100 dark:border-gray-700 overflow-hidden h-full flex flex-col"
+                    data-aos="fade-up" data-aos-delay="500">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./Photos/services/06.jpg" alt="تصميم داخلي وفرش"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 pt-0 relative flex-1">
+                        <div
+                            class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center -mt-7 mb-4 relative z-10 group-hover:bg-primary transition duration-300 shadow-lg">
+                            <i
+                                class="fas fa-couch text-2xl text-primary dark:text-blue-300 group-hover:text-white transition"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 dark:text-white" data-i18n="SERVICES.ITEMS.INTERIOR.TITLE">تصميم داخلي وفرش</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed" data-i18n="SERVICES.ITEMS.INTERIOR.DESC">تصميمات 3D مسبقة، واختيار
+                            الأثاث
+                            والمفروشات لتكتمل لوحة منزلك.</p>
+                    </div>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="card-glow bg-white dark:bg-dark-card rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group border border-gray-100 dark:border-gray-700 overflow-hidden h-full flex flex-col"
+                    data-aos="fade-up" data-aos-delay="600">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./Photos/services/07.jpg" alt="لاند سكيب وحمامات سباحة"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 pt-0 relative flex-1">
+                        <div
+                            class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center -mt-7 mb-4 relative z-10 group-hover:bg-primary transition duration-300 shadow-lg">
+                            <i
+                                class="fas fa-water text-2xl text-primary dark:text-blue-300 group-hover:text-white transition"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 dark:text-white" data-i18n="SERVICES.ITEMS.LANDSCAPE.TITLE">لاند سكيب وحمامات سباحة</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed" data-i18n="SERVICES.ITEMS.LANDSCAPE.DESC">تصميم وتنسيق الحدائق، حمامات
+                            السباحة، والبرجولات لخلق متنفس طبيعي خلاب في منزلك.</p>
+                    </div>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="card-glow bg-white dark:bg-dark-card rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group border border-gray-100 dark:border-gray-700 overflow-hidden h-full flex flex-col"
+                    data-aos="fade-up" data-aos-delay="700">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./Photos/services/08.jpg" alt="واجهات خارجية وتشطيبات"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 pt-0 relative flex-1">
+                        <div
+                            class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center -mt-7 mb-4 relative z-10 group-hover:bg-primary transition duration-300 shadow-lg">
+                            <i
+                                class="fas fa-city text-2xl text-primary dark:text-blue-300 group-hover:text-white transition"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 dark:text-white" data-i18n="SERVICES.ITEMS.EXTERIOR.TITLE">واجهات خارجية وتشطيبات</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed" data-i18n="SERVICES.ITEMS.EXTERIOR.DESC">تنفيذ الواجهات الخارجية
+                            (حجر،
+                            GRC، دهانات) بتصاميم عصرية تعكس فخامة المبنى من النظرة الأولى.</p>
+                    </div>
+                </div>
+
+                <!-- Service 9 -->
+                <div class="card-glow bg-white dark:bg-dark-card rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group border border-gray-100 dark:border-gray-700 overflow-hidden h-full flex flex-col"
+                    data-aos="fade-up" data-aos-delay="800">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./Photos/services/09.avif" alt="عزل صوتي وسينما منزلية"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 pt-0 relative flex-1">
+                        <div
+                            class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center -mt-7 mb-4 relative z-10 group-hover:bg-primary transition duration-300 shadow-lg">
+                            <i
+                                class="fas fa-film text-2xl text-primary dark:text-blue-300 group-hover:text-white transition"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 dark:text-white" data-i18n="SERVICES.ITEMS.ISOLATION.TITLE">عزل صوتي وسينما منزلية</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed" data-i18n="SERVICES.ITEMS.ISOLATION.DESC">تجهيز غرف السينما المنزلية
+                            وعزل
+                            الاستوديوهات بأحدث تقنيات الصوت، لتعيش تجربة ترفيهية استثنائية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white dark:bg-dark-bg">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div data-aos="fade-left">
+                    <h4 class="text-primary dark:text-blue-400 font-bold uppercase tracking-wider mb-2" data-i18n="PORTFOLIO.LABEL">معرض الأعمال
+                    </h4>
+                    <h2 class="text-3xl md:text-4xl font-black dark:text-white" data-i18n="PORTFOLIO.TITLE">أحدث مشاريعنا</h2>
+                </div>
+            </div>
+
+            <!-- Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer" data-index="0"
+                    onclick="openProjectModal(0)" data-aos="zoom-in">
+                    <img src="./Photos/01/01.jpg" alt="احدي الشقق بمدينتي"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.0.CATEGORY">طبي</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.0.TITLE">احدي الشقق بمدينتي</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer" data-index="1"
+                    onclick="openProjectModal(1)" data-aos="zoom-in">
+                    <img src="./Photos/02/01.jpg" alt="شقة الشيخ زايد"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.1.CATEGORY">لاند
+                                سكيب</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.1.TITLE">شقة الشيخ زايد</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer" data-index="2"
+                    onclick="openProjectModal(2)" data-aos="zoom-in">
+                    <img src="./Photos/03/01.jpg" alt="مكتب إداري - العاصمة"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">طبي</span>
+                            <h3 class="text-white text-xl font-bold mb-2">مكتب إداري - العاصمة</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden" data-index="3"
+                    onclick="openProjectModal(3)" data-aos="zoom-in">
+                    <img src="./Photos/04/01.jpg" alt="شقة سكنية - المعادي"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">سكني</span>
+                            <h3 class="text-white text-xl font-bold mb-2">شقة سكنية - المعادي</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden" data-index="4"
+                    onclick="openProjectModal(4)" data-aos="zoom-in">
+                    <img src="./Photos/05/01.jpg" alt="عيادة طبية - المهندسين"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.4.CATEGORY">سكني</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.4.TITLE">عيادة طبية - المهندسين</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden" data-index="5"
+                    onclick="openProjectModal(5)" data-aos="zoom-in">
+                    <img src="./Photos/06/01.jpg" alt="شقة سكنية - الشروق"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.5.CATEGORY">تشطيب
+                                متكامل</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.5.TITLE">شقة سكنية - الشروق</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 7 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden" data-index="6"
+                    onclick="openProjectModal(6)" data-aos="zoom-in">
+                    <img src="./Photos/07/01.jpg" alt="دوبلكس - 6 أكتوبر"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.6.CATEGORY">تجهيز
+                                مكاتب</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.6.TITLE">دوبلكس - 6 أكتوبر</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 8 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden" data-index="7"
+                    onclick="openProjectModal(7)" data-aos="zoom-in">
+                    <img src="./Photos/08/01.jpg" alt="مقر شركة - التجمع"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">لاند
+                                سكيب</span>
+                            <h3 class="text-white text-xl font-bold mb-2">مقر شركة - التجمع</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 9 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden" data-index="8"
+                    onclick="openProjectModal(8)" data-aos="zoom-in">
+                    <img src="./Photos/09/01.jpg" alt="شالية - الساحل الشمالي"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.8.CATEGORY">تجهيز
+                                مكاتب</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.8.TITLE">شالية - الساحل الشمالي</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 10 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden" data-index="9"
+                    onclick="openProjectModal(9)" data-aos="zoom-in">
+                    <img src="./Photos/10/01.jpg" alt="بنتهاوس - العاصمة"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">تجاري</span>
+                            <h3 class="text-white text-xl font-bold mb-2">بنتهاوس - العاصمة</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 11 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="10" onclick="openProjectModal(10)" data-aos="zoom-in">
+                    <img src="./Photos/11/01.jpg" alt="فيلا الرحاب"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.10.CATEGORY">تشطيب
+                                متكامل</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.10.TITLE">شقة سكنيه - الرحاب</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 12 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="11" onclick="openProjectModal(11)" data-aos="zoom-in">
+                    <img src="./Photos/12/01.jpg" alt="شقة فندقية - الزمالك"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.11.CATEGORY">طبي</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.11.TITLE">شقة فندقية - الزمالك</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 13 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="12" onclick="openProjectModal(12)" data-aos="zoom-in">
+                    <img src="./Photos/13/01.jpg" alt="مركز تجاري - الشيخ زايد"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">سكني</span>
+                            <h3 class="text-white text-xl font-bold mb-2">شقه سكنيه - الشيخ زايد</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 14 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="13" onclick="openProjectModal(13)" data-aos="zoom-in">
+                    <img src="./Photos/14/01.jpg" alt="جيم وسبا - هليوبوليس"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.13.CATEGORY">تجاري</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.13.TITLE">شقه سكنية - هليوبوليس</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 15 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="14" onclick="openProjectModal(14)" data-aos="zoom-in">
+                    <img src="./Photos/15/01.jpg" alt="صيدلية - مدينة نصر"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">تشطيب
+                                متكامل</span>
+                            <h3 class="text-white text-xl font-bold mb-2">شقه - مدينة نصر</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 16 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="15" onclick="openProjectModal(15)" data-aos="zoom-in">
+                    <img src="./Photos/16/01.jpg" alt="فيلا - مدينتي"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.15.CATEGORY">ديكور
+                                داخلي</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.15.TITLE">شقه - مدينتي</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 17 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="16" onclick="openProjectModal(16)" data-aos="zoom-in">
+                    <img src="./Photos/17/01.jpg" alt="مكتب محاماة - وسط البلد"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.16.CATEGORY">تشطيب
+                                متكامل</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.16.TITLE">مكتب محاماة - وسط البلد</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 18 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="17" onclick="openProjectModal(17)" data-aos="zoom-in">
+                    <img src="./Photos/18/01.jpg" alt="معرض سيارات - التجمع"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.17.CATEGORY">تجهيز
+                                مكاتب</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.17.TITLE">شقه سكنيه - التجمع</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 19 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="18" onclick="openProjectModal(18)" data-aos="zoom-in">
+                    <img src="./Photos/19/01.jpg" alt="عيادة أسنان - الدقي"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">تجاري</span>
+                            <h3 class="text-white text-xl font-bold mb-2">عيادة أسنان - الدقي</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 20 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="19" onclick="openProjectModal(19)" data-aos="zoom-in">
+                    <img src="./Photos/20/01.jpg" alt="شقة سكنية - المعراج"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">تشطيب
+                                متكامل</span>
+                            <h3 class="text-white text-xl font-bold mb-2">شقة سكنية - التجمع الخامس</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 21 -->
+                <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="20" onclick="openProjectModal(20)" data-aos="zoom-in">
+                    <img src="./Photos/21/01.jpg" alt="فيلا - المقطم"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block" data-i18n="PORTFOLIO.ITEMS.20.CATEGORY">تجهيز
+                                مكاتب</span>
+                            <h3 class="text-white text-xl font-bold mb-2" data-i18n="PORTFOLIO.ITEMS.20.TITLE">شقه سكنيه - التجمع الخامس</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span data-i18n="PORTFOLIO.VIEW_PHOTOS">عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 22 -->
+                <!-- <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="21" onclick="openProjectModal(21)" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="مقر إداري - القرية الذكية"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">تجاري</span>
+                            <h3 class="text-white text-xl font-bold mb-2">مقر إداري - القرية الذكية</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- Project 23 -->
+                <!-- <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="22" onclick="openProjectModal(22)" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="كافيه - جاردن سيتي"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">تجاري</span>
+                            <h3 class="text-white text-xl font-bold mb-2">كافيه - جاردن سيتي</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- Project 24 -->
+                <!-- <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="23" onclick="openProjectModal(23)" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="شقة مودرن - حدائق الاهرام"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">تجهيز
+                                مكاتب</span>
+                            <h3 class="text-white text-xl font-bold mb-2">شقة مودرن - حدائق الاهرام</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- Project 25 -->
+                <!-- <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="24" onclick="openProjectModal(24)" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="فيلا كلاسيك - العبور"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">لاند
+                                سكيب</span>
+                            <h3 class="text-white text-xl font-bold mb-2">فيلا كلاسيك - العبور</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- Project 26 -->
+                <!-- <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="25" onclick="openProjectModal(25)" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="ستوديو تصوير - المعادي"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">تشطيب
+                                متكامل</span>
+                            <h3 class="text-white text-xl font-bold mb-2">ستوديو تصوير - المعادي</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- Project 27 -->
+                <!-- <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="26" onclick="openProjectModal(26)" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="حضانة أطفال - الشروق"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">ديكور
+                                داخلي</span>
+                            <h3 class="text-white text-xl font-bold mb-2">حضانة أطفال - الشروق</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- Project 28 -->
+                <!-- <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="27" onclick="openProjectModal(27)" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="مركز تجميل - التجمع"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">ديكور
+                                داخلي</span>
+                            <h3 class="text-white text-xl font-bold mb-2">مركز تجميل - التجمع</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- Project 29 -->
+                <!-- <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="28" onclick="openProjectModal(28)" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="فيلا - الساحل"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">طبي</span>
+                            <h3 class="text-white text-xl font-bold mb-2">فيلا - الساحل</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- Project 30 -->
+                <!-- <div class="project-card group relative overflow-hidden rounded-xl cursor-pointer hidden"
+                    data-index="29" onclick="openProjectModal(29)" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1600210491892-03d54cc0a344?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="شقة - العاصمة الإدارية"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-end p-6">
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition duration-500">
+                            <span class="text-primary text-xs font-bold uppercase tracking-wider mb-2 block">تجهيز
+                                مكاتب</span>
+                            <h3 class="text-white text-xl font-bold mb-2">شقة - العاصمة الإدارية</h3>
+                            <div class="flex items-center gap-2 text-white/80 text-sm">
+                                <i class="fas fa-images"></i>
+                                <span>عرض الصور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+
+                <!-- Load More / Show Less Buttons -->
+                <div class="mt-12 flex justify-center items-center gap-4 w-full" id="load-more-container">
+                    <button onclick="loadMoreProjects()" id="load-more-btn"
+                        class=" btn btn-premium btn-shine px-8 py-3 bg-primary text-white rounded-full font-bold shadow-lg hover:shadow-primary/40 transform hover:-translate-y-1 transition-all duration-300 group flex items-center gap-2">
+                        <span data-i18n="PORTFOLIO.BTN_LOAD_MORE">عرض المزيد</span> <i class="fas fa-arrow-down group-hover:translate-y-1 transition-transform"></i>
+                    </button>
+
+                    <button onclick="showLessProjects()" id="show-less-btn"
+                        class="hidden px-8 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 border border-gray-200 dark:border-gray-700 rounded-full font-bold shadow-sm hover:bg-gray-50 dark:hover:bg-gray-700 hover:border-primary/50 hover:text-primary dark:hover:text-gold transform hover:-translate-y-1 transition-all duration-300 group flex items-center gap-2">
+                        <span data-i18n="PORTFOLIO.BTN_SHOW_LESS">عرض أقل</span> <i class="fas fa-arrow-up group-hover:-translate-y-1 transition-transform"></i>
+                    </button>
+                </div>
+            </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-primary dark:bg-blue-900/20 text-white relative">
+        <div class="absolute inset-0 bg-primary dark:bg-dark-bg opacity-90 z-0"></div>
+        <div
+            class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/dark-matter.png')] opacity-30 z-0">
+        </div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-black mb-4 text-white" data-i18n="TESTIMONIALS.TITLE">ماذا يقول عملاؤنا؟</h2>
+                <div class="w-20 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20" data-aos="fade-up">
+                    <div class="text-gold text-2xl mb-4">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="text-gray-100 mb-6 leading-relaxed" data-i18n="TESTIMONIALS.ITEMS.0.TEXT">
+                        "تجربة ممتازة مع IFG، التزام تام بالمواعيد وجودة التشطيب فاقت توقعاتي. المهندسين كانوا متعاونين
+                        جداً في كل التفاصيل."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-white" data-i18n="TESTIMONIALS.ITEMS.0.NAME">أحمد محمود</h5>
+                            <span class="text-sm text-gray-300" data-i18n="TESTIMONIALS.ITEMS.0.ROLE">مالك فيلا</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <div class="text-gold text-2xl mb-4">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="text-gray-100 mb-6 leading-relaxed" data-i18n="TESTIMONIALS.ITEMS.1.TEXT">
+                        "حولوا شقتي لمكان ساحر. التصميمات الـ 3D كانت مطابقة للواقع تماماً. شكراً لكل فريق العمل."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-white" data-i18n="TESTIMONIALS.ITEMS.1.NAME">سارة علي</h5>
+                            <span class="text-sm text-gray-300" data-i18n="TESTIMONIALS.ITEMS.1.ROLE">مهندسة ديكور</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20" data-aos="fade-up"
+                    data-aos-delay="200">
+                    <div class="text-gold text-2xl mb-4">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="text-gray-100 mb-6 leading-relaxed" data-i18n="TESTIMONIALS.ITEMS.2.TEXT">
+                        "أفضل شركة تعاملت معها في مجال المقاولات. دقة، أمانة، وأسعار تنافسية مقابل الجودة المقدمة."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/men/85.jpg" alt="Client"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-white" data-i18n="TESTIMONIALS.ITEMS.2.NAME">م. خالد حسن</h5>
+                            <span class="text-sm text-gray-300" data-i18n="TESTIMONIALS.ITEMS.2.ROLE">مدير شركة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20" data-aos="fade-up">
+                    <div class="text-gold text-2xl mb-4">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="text-gray-100 mb-6 leading-relaxed" data-i18n="TESTIMONIALS.ITEMS.3.TEXT">
+                        "انبهاري الحقيقي كان بمستوى التشطيب الذكي. نفذوا نظام الـ Smart Home بكفاءة عالية جداً، وده سهل
+                        عليا حاجات كتير في بيتي. بجد شغل محترفين."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Client"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-white" data-i18n="TESTIMONIALS.ITEMS.3.NAME">محمد الشريف</h5>
+                            <span class="text-sm text-gray-300" data-i18n="TESTIMONIALS.ITEMS.3.ROLE">مدير شركة برمجيات</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <div class="text-gold text-2xl mb-4">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="text-gray-100 mb-6 leading-relaxed" data-i18n="TESTIMONIALS.ITEMS.4.TEXT">
+                        "كنت قلقانة جداً من فكرة تجديد العيادة وأنا شغالة، لكن الفريق كان قمة في الاحترام والهدوء. خلصوا
+                        الشغل في وقت قياسي وبنظافة تامة. النتيجة مبهجة للمرضى."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Client"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-white" data-i18n="TESTIMONIALS.ITEMS.4.NAME">د. ريهام حسن</h5>
+                            <span class="text-sm text-gray-300" data-i18n="TESTIMONIALS.ITEMS.4.ROLE">طبيبة أسنان</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20" data-aos="fade-up"
+                    data-aos-delay="200">
+                    <div class="text-gold text-2xl mb-4">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="text-gray-100 mb-6 leading-relaxed" data-i18n="TESTIMONIALS.ITEMS.5.TEXT">
+                        "بحكم شغلي، شفت تشطيبات كتير، لكن مستوى الـ Finishing عند IFG في حتة تانية. اهتمامهم بالتفاصيل
+                        الصغيرة اللي مش أي حد ياخد باله منها هو سر تميزهم."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/men/91.jpg" alt="Client"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-white" data-i18n="TESTIMONIALS.ITEMS.5.NAME">م. طارق عز الدين</h5>
+                            <span class="text-sm text-gray-300" data-i18n="TESTIMONIALS.ITEMS.5.ROLE">استشاري عقاري</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white dark:bg-dark-bg">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div data-aos="fade-left">
+                    <h4 class="text-primary dark:text-blue-400 font-bold uppercase tracking-wider mb-2" data-i18n="CONTACT.LABEL">تواصل معنا</h4>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 dark:text-white" data-i18n="CONTACT.SUBTITLE">هل لديك مشروع؟ <br> لنبدأ العمل
+                        معاً</h2>
+                    <p class="text-gray-600 dark:text-gray-300 mb-8" data-i18n="CONTACT.DESCRIPTION">
+                        نسعد بتلقي استفساراتكم والرد عليها. املأ النموذج وسنقوم بالتواصل معك في أقرب وقت لترتيب معاينة
+                        مجانية.
+                    </p>
+
+                    <div class="space-y-6">
+                        <!-- Phone -->
+                        <a href="tel:+201150333001"
+                            class="flex items-center gap-4 group hover:bg-gray-50 dark:hover:bg-gray-800 p-4 rounded-xl transition">
+                            <div
+                                class="w-12 h-12 bg-blue-100 dark:bg-blue-900 rounded-full flex items-center justify-center text-primary dark:text-blue-300 text-xl group-hover:bg-primary group-hover:text-white transition">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold dark:text-white" data-i18n="CONTACT.INFO.PHONE_LABEL">اتصل بنا</h5>
+                                <p class="text-gray-600 dark:text-gray-400 font-sans" dir="ltr">+20 115 033 3001</p>
+                            </div>
+                        </a>
+
+                        <!-- Email -->
+                        <a href="mailto:i.f.g.finishing.and.decorations@gmail.com"
+                            class="flex items-center gap-4 group hover:bg-gray-50 dark:hover:bg-gray-800 p-4 rounded-xl transition">
+                            <div
+                                class="w-12 h-12 bg-blue-100 dark:bg-blue-900 rounded-full flex items-center justify-center text-primary dark:text-blue-300 text-xl group-hover:bg-primary group-hover:text-white transition">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="overflow-hidden">
+                                <h5 class="font-bold dark:text-white" data-i18n="CONTACT.INFO.EMAIL_LABEL">البريد الإلكتروني</h5>
+                                <p class="text-gray-600 dark:text-gray-400 text-sm break-words font-sans">
+                                    i.f.g.finishing.and.decorations@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <!-- Location -->
+                        <a href="https://www.google.com/maps?q=30.1349646,31.6138" target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex items-center gap-4 group hover:bg-gray-50 dark:hover:bg-gray-800 p-4 rounded-xl transition">
+                            <div
+                                class="w-12 h-12 bg-blue-100 dark:bg-blue-900 rounded-full flex items-center justify-center text-primary dark:text-blue-300 text-xl group-hover:bg-primary group-hover:text-white transition">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold dark:text-white" data-i18n="CONTACT.INFO.ADDRESS_LABEL">مقر الشركة</h5>
+                                <p class="text-gray-600 dark:text-gray-400 text-sm" data-i18n="CONTACT.INFO.ADDRESS_FULL">مدينة الشروق / مول بانوراما / الدور
+                                    الثاني/ مكتب 8D / بجوار البنك الأهلي</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="bg-gray-50 dark:bg-dark-card p-8 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700"
+                    data-aos="fade-right">
+                    <form id="contact-form">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2" data-i18n="CONTACT.FORM.NAME_LABEL">الاسم
+                                    بالكامل</label>
+                                <input type="text" name="name" id="name" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-dark-bg dark:text-white focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition"
+                                    placeholder="الاسم" data-i18n-placeholder="CONTACT.FORM.NAME_PLACEHOLDER">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2" data-i18n="CONTACT.FORM.PHONE_LABEL">رقم
+                                    الهاتف</label>
+                                <input type="tel" name="phone" id="phone" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-dark-bg dark:text-white focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition"
+                                    placeholder="01xxxxxxxxx" data-i18n-placeholder="CONTACT.FORM.PHONE_PLACEHOLDER">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2" data-i18n="CONTACT.FORM.SERVICE_LABEL">نوع الخدمة
+                                المطلوبة</label>
+                            <select name="service" id="service"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-dark-bg dark:text-white focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition">
+                                <option value="تشطيب كامل" data-i18n="CONTACT.FORM.SERVICE_OPTIONS.FULL">تشطيب كامل</option>
+                                <option value="ديكور داخلي" data-i18n="CONTACT.FORM.SERVICE_OPTIONS.DECOR">ديكور داخلي</option>
+                                <option value="أعمال بناء" data-i18n="CONTACT.FORM.SERVICE_OPTIONS.CONSTRUCTION">أعمال بناء</option>
+                                <option value="أخرى" data-i18n="CONTACT.FORM.SERVICE_OPTIONS.OTHER">أخرى</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2" data-i18n="CONTACT.FORM.MESSAGE_LABEL">رسالتك</label>
+                            <textarea name="message" id="message" required rows="4"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-dark-bg dark:text-white focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition"
+                                placeholder="اكتب تفاصيل مشروعك هنا..." data-i18n-placeholder="CONTACT.FORM.MESSAGE_PLACEHOLDER"></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn"
+                            class="btn-premium btn-shine w-full py-4 bg-primary text-white font-bold rounded-xl shadow-lg flex items-center justify-center gap-2">
+                            <span data-i18n="CONTACT.FORM.BTN_SUBMIT">إرسال الطلب</span>
+                            <i class="fas fa-paper-plane text-sm"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-gradient-border bg-gray-900 text-white pt-8 pb-4 border-t border-gray-800 text-sm">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+                <!-- Brand -->
+                <div class="lg:col-span-1">
+                    <a href="#" class="text-3xl font-black tracking-tighter text-white mb-4 inline-block" data-i18n="FOOTER.ABOUT_TITLE">
+                        IFG<span class="text-gold">.</span>
+                    </a>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed" data-i18n="FOOTER.ABOUT_DESC">
+                        شريكك الموثوق في رحلة بناء وتشطيب منزلك. نلتزم بأعلى معايير الجودة لنحقق حلمك على أرض الواقع.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="https://www.facebook.com/InternationalForFinishesAndGeneralContracting" target="_blank"
+                            class="w-9 h-9 rounded-full bg-blue-600/20 text-blue-500 flex items-center justify-center hover:bg-blue-600 hover:text-white transition transform hover:scale-110 border border-blue-600/30"><i
+                                class="fab fa-facebook-f text-sm"></i></a>
+                        <a href="https://www.instagram.com/ldwlylltshtybt/?fbclid=IwY2xjawO2PdxleHRuA2FlbQIxMABicmlkETFLUkNka0ZNZFlzQnBmUTNyc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHhf0qgjUdxw3GUHoA6qxiyDZsHXfs63oqgQs2FH0pcnRq-4C_JTWdyXk2xoS_aem_tO-mzcf53aXo7KwnfF3d1g#"
+                            target="_blank"
+                            class="w-9 h-9 rounded-full bg-pink-600/20 text-pink-500 flex items-center justify-center hover:bg-pink-600 hover:text-white transition transform hover:scale-110 border border-pink-600/30"><i
+                                class="fab fa-instagram text-sm"></i></a>
+                        <a href="https://wa.me/201150333001" target="_blank"
+                            class="w-9 h-9 rounded-full bg-green-500/20 text-green-500 flex items-center justify-center hover:bg-green-500 hover:text-white transition transform hover:scale-110 border border-green-500/30"><i
+                                class="fab fa-whatsapp text-sm"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="text-base font-bold mb-4 text-white border-b-2 border-primary inline-block pb-1" data-i18n="FOOTER.LINKS_TITLE">روابط
+                        سريعة</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="footer-link-slide text-gray-400 hover:text-gold transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-gray-600"></i> <span data-i18n="NAV.HOME">الرئيسية</span></a></li>
+                        <li><a href="#about" class="footer-link-slide text-gray-400 hover:text-gold transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-gray-600"></i> <span data-i18n="NAV.ABOUT">من نحن</span></a></li>
+                        <li><a href="#services"
+                                class="footer-link-slide text-gray-400 hover:text-gold transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-gray-600"></i> <span data-i18n="NAV.SERVICES">خدماتنا</span></a></li>
+                        <li><a href="#portfolio"
+                                class="footer-link-slide text-gray-400 hover:text-gold transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-gray-600"></i> <span data-i18n="NAV.PORTFOLIO">معرض الأعمال</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-base font-bold mb-4 text-white border-b-2 border-primary inline-block pb-1" data-i18n="FOOTER.SERVICES_TITLE">خدماتنا
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#services"
+                                class="footer-link-slide text-gray-400 hover:text-gold transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-gray-600"></i> <span data-i18n="FOOTER.SERVICES_LIST.1">التشطيبات الداخلية</span></a></li>
+                        <li><a href="#services"
+                                class="footer-link-slide text-gray-400 hover:text-gold transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-gray-600"></i> <span data-i18n="FOOTER.SERVICES_LIST.2">الديكور والتصميم</span></a></li>
+                        <li><a href="#services"
+                                class="footer-link-slide text-gray-400 hover:text-gold transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-gray-600"></i> <span data-i18n="FOOTER.SERVICES_LIST.3">أعمال الكهرباء والسباكة</span></a>
+                        </li>
+                        <li><a href="#services"
+                                class="footer-link-slide text-gray-400 hover:text-gold transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-gray-600"></i> <span data-i18n="FOOTER.SERVICES_LIST.4">ترميم المباني</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info Footer -->
+                <div>
+                    <h4 class="text-base font-bold mb-4 text-white border-b-2 border-primary inline-block pb-1" data-i18n="FOOTER.CONTACT_TITLE">بيانات
+                        التواصل</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=30.0571%2C31.2387&fbclid=IwY2xjawO2rQZleHRuA2FlbQIxMABicmlkETFFZGZOY3Nzc3JNN3FaM0tNc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHocSAw2r7Inz5-1uTAEItClPuBRBsDhhMmpgbYBV1CgA_u0Et25wku5kcCDt_aem_ZPi4vwQ9p1Atz55EOWGgag"
+                                target="_blank" rel="noopener noreferrer"
+                                class="flex items-start gap-3 text-gray-400 hover:text-gold transition">
+                                <i class="fas fa-map-marker-alt mt-1 text-primary"></i>
+                                <span class="leading-tight" data-i18n="CONTACT.INFO.ADDRESS_VALUE">مدينة الشروق، مول بانوراما، الدور الثاني، مكتب 8D</span>
+                            </a>
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-400">
+                            <i class="fas fa-phone-alt text-primary"></i>
+                            <span class="font-sans" dir="ltr" data-i18n="CONTACT.INFO.PHONE_NUMBER">+20 115 033 3001</span>
+                        </li>
+                        <li>
+                            <a href="mailto:i.f.g.finishing.and.decorations@gmail.com"
+                                class="flex items-center gap-3 text-gray-400 hover:text-gold transition">
+                                <i class="fas fa-envelope text-primary"></i>
+                                <span class="font-sans text-xs" data-i18n="CONTACT.INFO.EMAIL_VALUE">i.f.g.finishing.and.decorations@gmail.com</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-xs">
+                <p data-i18n="FOOTER.COPYRIGHT">جميع الحقوق محفوظة لـ IFG © 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- i18n System -->
+    <script type="module" src="js/i18n.js"></script>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="fixed inset-0 z-[9999] hidden">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-black/95 backdrop-blur-xl transition-opacity duration-500"
+            onclick="closeProjectModal()"></div>
+
+        <!-- Content Container -->
+        <div class="relative w-full h-full flex items-center justify-center p-4 md:p-8 pointer-events-none">
+            <!-- Modal Box: Modern Split Layout -->
+            <div class="bg-white dark:bg-zinc-900 w-full max-w-7xl h-[90vh] md:h-[85vh] rounded-[2rem] overflow-hidden shadow-2xl transform scale-95 opacity-0 transition-all duration-500 pointer-events-auto flex flex-col md:flex-row relative group/modal"
+                id="modal-content">
+
+                <!-- Left Side: Image Gallery (70% Fixed) -->
+                <div
+                    class="modal-gallery-strict relative w-full md:w-[70%] md:flex-[0_0_70%] md:max-w-[70%] h-[45%] md:h-full bg-black group/gallery overflow-hidden">
+                    <img id="modal-image" src=""
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+
+                    <!-- Gradient Overlays -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none opacity-60">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent pointer-events-none">
+                    </div>
+
+                    <!-- Navigation Controls -->
+                    <div class="absolute inset-0 flex items-center justify-between px-4 pointer-events-none">
+                        <button onclick="nextSlide()"
+                            class="pointer-events-auto w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white hover:bg-white hover:text-black transition-all duration-300 flex items-center justify-center group/btn shadow-lg transform translate-x-4 opacity-0 group-hover/gallery:translate-x-0 group-hover/gallery:opacity-100">
+                            <i class="fas fa-chevron-right text-lg"></i>
+                        </button>
+
+                        <button onclick="prevSlide()"
+                            class="pointer-events-auto w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white hover:bg-white hover:text-black transition-all duration-300 flex items-center justify-center group/btn shadow-lg transform -translate-x-4 opacity-0 group-hover/gallery:translate-x-0 group-hover/gallery:opacity-100">
+                            <i class="fas fa-chevron-left text-lg"></i>
+                        </button>
+                    </div>
+
+                    <!-- Auto Slide Control -->
+                    <button onclick="toggleAutoSlide()" id="auto-slide-btn"
+                        class="absolute bottom-6 left-6 pointer-events-auto w-10 h-10 rounded-full bg-black/40 backdrop-blur-md border border-white/20 text-white hover:bg-primary hover:text-white transition flex items-center justify-center z-20">
+                        <i class="fas fa-pause text-xs" id="auto-slide-icon"></i>
+                    </button>
+                </div>
+
+                <!-- Right Side: Project Details (30%) -->
+                <div
+                    class="modal-details-strict w-full md:w-[30%] md:flex-[0_0_30%] md:max-w-[30%] h-[55%] md:h-full bg-white dark:bg-zinc-900 flex flex-col relative z-10 shadow-[-10px_0_30px_rgba(0,0,0,0.1)]">
+
+                    <!-- Close Button (Top Right) -->
+                    <div class="absolute top-4 left-4 z-20 md:hidden">
+                        <button onclick="closeProjectModal()"
+                            class="w-10 h-10 rounded-full bg-white/80 dark:bg-black/50 backdrop-blur shadow-lg flex items-center justify-center text-gray-800 dark:text-white">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+
+                    <!-- Content Scroll Area -->
+                    <div class="flex-1 overflow-y-auto p-6 md:p-10">
+
+                        <!-- Header -->
+                        <div class="mb-8">
+                            <span id="modal-category"
+                                class="inline-block px-3 py-1 bg-primary/10 text-primary dark:bg-gold/20 dark:text-gold rounded-full text-xs font-bold tracking-wider mb-4 border border-primary/20 dark:border-gold/20"></span>
+                            <h2 id="modal-title"
+                                class="text-2xl md:text-3xl lg:text-4xl font-black text-gray-900 dark:text-white leading-tight mb-2">
+                            </h2>
+                            <div class="h-1 w-20 bg-primary dark:bg-gold rounded-full"></div>
+                        </div>
+
+                        <!-- Project Metadata Grid -->
+                        <div
+                            class="grid grid-cols-2 gap-y-6 gap-x-4 mb-8 py-6 border-y border-gray-100 dark:border-gray-800">
+                            <div>
+                                <span class="block text-xs uppercase tracking-wider text-gray-400 mb-1" data-i18n="PORTFOLIO.MODAL.CLIENT">العميل</span>
+                                <span id="modal-client"
+                                    class="block text-sm font-bold text-gray-800 dark:text-gray-200"></span>
+                            </div>
+                            <div>
+                                <span class="block text-xs uppercase tracking-wider text-gray-400 mb-1" data-i18n="PORTFOLIO.MODAL.LOCATION">الموقع</span>
+                                <span id="modal-location"
+                                    class="block text-sm font-bold text-gray-800 dark:text-gray-200"></span>
+                            </div>
+                            <div>
+                                <span class="block text-xs uppercase tracking-wider text-gray-400 mb-1" data-i18n="PORTFOLIO.MODAL.AREA">المساحة</span>
+                                <span id="modal-area"
+                                    class="block text-sm font-bold text-gray-800 dark:text-gray-200"></span>
+                            </div>
+                            <div>
+                                <span class="block text-xs uppercase tracking-wider text-gray-400 mb-1" data-i18n="PORTFOLIO.MODAL.YEAR">السنة</span>
+                                <span id="modal-year"
+                                    class="block text-sm font-bold text-gray-800 dark:text-gray-200"></span>
+                            </div>
+                        </div>
+
+                        <!-- Description -->
+                        <div class="prose dark:prose-invert max-w-none">
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-3" data-i18n="PORTFOLIO.MODAL.DETAILS_TITLE">تفاصيل المشروع</h3>
+                            <p id="modal-description"
+                                class="text-gray-600 dark:text-gray-400 leading-relaxed text-sm md:text-base text-justify">
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Footer Action Area -->
+                    <div
+                        class="p-6 border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-black/20 backdrop-blur-sm shrink-0 flex justify-between items-center">
+                        <button onclick="closeProjectModal()"
+                            class="flex items-center gap-3 text-gray-500 hover:text-red-600 dark:text-gray-400 dark:hover:text-red-400 transition-colors group px-4 py-2 rounded-lg hover:bg-red-50 dark:hover:bg-red-900/10">
+                            <i class="fas fa-times text-lg group-hover:scale-110 transition-transform"></i>
+                            <span class=" font-bold text-sm" data-i18n="PORTFOLIO.MODAL.BTN_CLOSE">إغلاق النافذة</span>
+                        </button>
+
+                        <a href="#contact" onclick="closeProjectModal()"
+                            class="bg-primary hover:bg-primary-dark text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-lg shadow-primary/30 hover:shadow-primary/50 transition-all transform hover:-translate-y-0.5" data-i18n="PORTFOLIO.MODAL.BTN_REQUEST">
+                            اطلب تصميم مماثل
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
