@@ -1,3 +1,9 @@
+// Force Scroll to Top on Load
+if (history.scrollRestoration) {
+    history.scrollRestoration = 'manual';
+}
+window.scrollTo(0, 0);
+
 // Initialize AOS
 AOS.init({
     once: true,
@@ -70,6 +76,9 @@ const showNotification = (title, message, type = 'success') => {
 
 // Preloader
 window.addEventListener('load', () => {
+    // Force scroll to top again on load to ensure mobile browsers comply
+    window.scrollTo(0, 0);
+
     const loader = document.getElementById('loader');
     if (!loader) return;
     
