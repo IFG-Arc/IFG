@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-cairo: 'Cairo', 'sans-serif';
+
+    --color-primary: #1e3a8a;
+    --color-primary-light: #3b82f6;
+    --color-primary-dark: #172554;
+
+    --color-gold: #d4af37;
+
+
+    --color-dark-bg: #0f172a;
+    --color-dark-card: #1e293b;
+
+    --animate-float: float 6s ease-in-out infinite;
+    --animate-spin-slow: spin 12s linear infinite;
+    --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    --animate-slide-down: slideDown 0.8s ease-out;
+
+    @keyframes float {
+
+        0%,
+        100% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+
+    @keyframes slideDown {
+        from {
+            transform: translateY(-100%);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+}
+
+/* Global Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f8fafc;
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #1e3a8a, #d4af37);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, #1e40af, #b4932a);
+}
+
+/* Selection Color */
+::selection {
+    background-color: #d4af37;
+    color: #ffffff;
+}
+
+/* Glassmorphism */
+.glass {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark .glass {
+    background: rgba(15, 23, 42, 0.8);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Hero Gradient Text */
+.text-gradient {
+    background: linear-gradient(to right, #1e3a8a, #d4af37);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% auto;
+    animation: gradientMove 5s ease infinite;
+}
+
+.dark .text-gradient {
+    background: linear-gradient(to right, #60a5fa, #fcd34d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Loader */
+#loader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease;
+}
+
+.dark #loader {
+    background: #0f172a;
+}
+
+/* Custom Components */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 50;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-5px);
+}
+
+.btn-premium {
+    transition: all 0.3s ease;
+}
+
+.btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -10px rgba(30, 58, 138, 0.5);
+}
+
+.btn-premium:active {
+    transform: scale(0.98);
+}
+
+.btn-whatsapp-premium {
+    transition: all 0.3s ease;
+}
+
+.btn-whatsapp-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -10px rgba(37, 211, 102, 0.5);
+}
+
+.btn-outline-premium {
+    transition: all 0.3s ease;
+}
+
+.btn-outline-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -10px rgba(0, 0, 0, 0.1);
+}
+
+.card-glow {
+    transition: all 0.3s ease;
+}
+
+.card-glow:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+}
+
+.dark .card-glow:hover {
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.1);
+}
+
+/* Notification Animations */
+.notification-glass {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1);
+}
+
+.dark .notification-glass {
+    background: rgba(30, 41, 59, 0.9);
+}
+
+/* Infinite Scroll Animation */
+html[dir="rtl"] .animate-scroll {
+    animation: scroll-rtl 30s linear infinite;
+}
+html[dir="ltr"] .animate-scroll {
+    animation: scroll-ltr 30s linear infinite;
+}
+
+@keyframes scroll-rtl {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(50%); }
+}
+
+@keyframes scroll-ltr {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.slider-track:hover {
+    animation-play-state: paused;
+}
